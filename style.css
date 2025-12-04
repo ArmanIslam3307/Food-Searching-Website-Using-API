@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 20px;
+    background: url("https://saturo.com/cdn/shop/files/82e82bb9-db63-483d-8f18-14f3b5c7f584.jpg?v=1707313689&width=1500");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.hero {
+    padding: 30px 0;
+    width: 400px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: blue;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+#search {
+    width: 70%;
+    padding: 10px 20px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid black;
+}
+
+#btn {
+    padding: 10px;
+    background-color: blue;
+    border-radius: 5px;
+    outline: none;
+    color: white;
+    border: none;
+    transition: 0.3s;
+    width: 25%;
+}
+
+#btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Items */
+.items {
+    width: 100%;
+}
+
+.items .status {
+    font-size: 20px;
+    text-align: center;
+    color: red;
+    margin-bottom: 20px;
+}
+
+#container {
+    width: 980px;
+    margin: 0 auto;
+
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+.dataContainer {
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+#container img {
+    width: 100%;
+    height: auto;
+}
+
+.dataName {
+    text-align: center;
+    padding-bottom: 10px;
+
+}
+
+
+
+@media screen and (max-width: 960px) {
+    
+    
+    .content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #container img {
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+@media screen and (max-width: 560px) {
+    .content {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #container img {
+        width: 100%;
+        height: auto;
+    }
+
+}
