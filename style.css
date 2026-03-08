@@ -9,7 +9,7 @@
     justify-content: center;
     align-items: center;
     padding: 150px 20px;
-    background: url("https://saturo.com/cdn/shop/files/82e82bb9-db63-483d-8f18-14f3b5c7f584.jpg?v=1707313689&width=1500");
+    background: rgba(23,28,230,0.2);
     background-repeat: no-repeat;
     background-size: cover;
     margin-bottom: 20px;
@@ -103,7 +103,7 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
-    #container img {
+    #container {
         width: 100%;
         height: auto;
     }
@@ -115,7 +115,7 @@
         grid-template-columns: repeat(1, 1fr);
     }
 
-    #container img {
+    #container{
         width: 100%;
         height: auto;
     }
